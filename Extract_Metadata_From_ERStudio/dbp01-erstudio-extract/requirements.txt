@@ -111,7 +111,7 @@ pymysql==1.2.0
 pyodbc==5.5.0
 pytest==9.1.1
 python-dateutil==3.0.0
-python-dotenv==1.2.3
+python-dotenv==1.2.4
 python-slugify==8.0.4
 pytimeparse==1.1.8
 pytz==2026.3.post1
