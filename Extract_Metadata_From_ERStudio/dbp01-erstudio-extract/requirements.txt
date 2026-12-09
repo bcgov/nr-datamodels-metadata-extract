@@ -48,6 +48,8 @@ google-crc32c==1.8.0
 googleapis-common-protos[grpc]==1.76.0
 greenlet==3.5.6
 grpc-google-iam-v1==0.14.6
+grpcio==1.86.0
+grpcio-status==1.83.1
 grpcio==1.83.1
 grpcio-status==1.86.0
 h11==0.16.0
