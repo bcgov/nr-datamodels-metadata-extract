@@ -127,7 +127,7 @@ rpds-py==2026.6.3
 s3transfer==0.19.3
 secretstorage==3.5.0
 setuptools==84.2.1
-shapely==2.1.2
+shapely==2.2.0
 six==1.17.0
 snowplow-tracker==1.1.0
 soupsieve==4.0
