@@ -107,7 +107,7 @@ pydantic-core==2.50.5
 pydantic-settings==2.16.3
 pygments==2.21.0
 pyjwt[crypto]==2.15.1
-pymysql==1.2.0
+pymysql==1.2.4
 pyodbc==5.5.0
 pytest==9.1.1
 python-dateutil==3.0.0
