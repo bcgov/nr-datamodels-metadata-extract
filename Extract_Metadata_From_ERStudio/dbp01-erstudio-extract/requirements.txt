@@ -26,7 +26,7 @@ collate-sqllineage==2.1.11
 colorama==0.4.6
 cryptography==51.0.1
 daff==1.4.2
-dbt-adapters==1.24.5
+dbt-adapters==1.25.0
 dbt-common==1.39.0
 dbt-core==1.12.8
 dbt-core-experimental-parser==2.0.0b2
