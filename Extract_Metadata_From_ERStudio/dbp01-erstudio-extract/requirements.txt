@@ -114,7 +114,7 @@ pyjwt[crypto]==2.15.1
 pymysql==1.2.4
 pyodbc==5.5.0
 pytest==9.2.0
-python-dateutil==3.0.0
+python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-slugify==8.0.4
 pytimeparse==1.1.8
