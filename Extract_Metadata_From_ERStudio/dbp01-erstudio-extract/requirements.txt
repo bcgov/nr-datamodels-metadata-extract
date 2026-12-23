@@ -37,7 +37,7 @@ deepdiff==9.2.1
 diff-cover==10.5.1
 dnspython==2.9.2
 dsnparse==0.1.15
-durationpy==0.11
+durationpy==0.12
 email-validator==2.3.0
 google-api-core[grpc]==2.34.0
 google-auth==2.57.0
